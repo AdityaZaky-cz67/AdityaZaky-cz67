@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="Footer Wave Dark">
+  <defs>
+    <linearGradient id="fDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0D111A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="wBackD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="wFrontD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="fClipD">
+      <rect x="0.5" y="0.5" width="999" height="109" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClipD)">
+    <rect x="0" y="0" width="1000" height="110" fill="url(#fDark)"/>
+
+    <g>
+      <path d="M 0 82 Q 250 68 500 82 T 1000 82 T 1500 82 T 2000 82 L 2000 110 L 0 110 Z" fill="url(#wBackD)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="16s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <path d="M 0 88 Q 250 100 500 88 T 1000 88 T 1500 88 T 2000 88 L 2000 110 L 0 110 Z" fill="url(#wFrontD)"/>
+      <animateTransform attributeName="transform" type="translate" from="-1000 0" to="0 0" dur="12s" repeatCount="indefinite"/>
+    </g>
+
+    <text x="500" y="38" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Crafted with attention to UI/UX &amp; clean full-stack architecture</text>
+    <text x="500" y="60" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="1.6">ADITYA RIZQI FAIZZAKY  ·  FULL-STACK DEVELOPER  ·  JAKARTA</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="999" height="109" rx="18" fill="none" stroke="#22283A" stroke-width="1"/>
+</svg>

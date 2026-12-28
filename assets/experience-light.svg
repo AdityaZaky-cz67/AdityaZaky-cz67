@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="395" viewBox="0 0 1000 395" role="img" aria-label="Experience, Education, and Credentials">
+  <defs>
+    <linearGradient id="eBgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="eSpineLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- LEFT CARD: EXPERIENCE & EDUCATION TIMELINE -->
+  <g>
+    <rect x="0.5" y="0.5" width="530" height="394" rx="18" fill="url(#eBgLight)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="28" y="38" class="sans" font-size="12" font-weight="700" fill="#0284C7" letter-spacing="1.4">EXPERIENCE &amp; EDUCATION</text>
+
+    <!-- Spine -->
+    <line x1="38" y1="78" x2="38" y2="312" stroke="url(#eSpineLight)" stroke-width="2" stroke-opacity="0.65"/>
+
+    <!-- Milestone 1 -->
+    <circle cx="38" cy="80" r="6" fill="#10B981"/>
+    <circle cx="38" cy="80" r="6" fill="none" stroke="#10B981" stroke-width="1.4">
+      <animate attributeName="r" values="6;14" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="64" y="66" width="120" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="124" y="80.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#047857">2026 — PRESENT</text>
+    <text x="64" y="106" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Full-Stack Web Developer</text>
+    <text x="64" y="126" class="sans" font-size="12.5" font-weight="600" fill="#0284C7">Enterprise Web &amp; Business Systems · Jakarta</text>
+    <text x="64" y="145" class="sans" font-size="11.5" fill="#475569">Building web apps, responsive UIs, APIs &amp; business modules.</text>
+
+    <!-- Milestone 2 -->
+    <circle cx="38" cy="194" r="5.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="64" y="180" width="114" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="121" y="194.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284C7">JAN – APR 2026</text>
+    <text x="64" y="220" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Software Engineering Intern (PKL)</text>
+    <text x="64" y="240" class="sans" font-size="12.5" font-weight="600" fill="#0284C7">CV Enuma Technology · Surakarta</text>
+    <text x="64" y="259" class="sans" font-size="11.5" fill="#475569">4-month internship — Predikat Sangat Baik (93/100).</text>
+
+    <!-- Milestone 3 -->
+    <circle cx="38" cy="308" r="5.5" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="64" y="294" width="120" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <text x="124" y="308.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#4F46E5">2023 – MAY 2026</text>
+    <text x="64" y="334" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Software Engineering (RPL / PPLG)</text>
+    <text x="64" y="354" class="sans" font-size="12.5" font-weight="600" fill="#4F46E5">SMK Negeri 5 Surakarta · Avg 86.42</text>
+    <text x="64" y="373" class="sans" font-size="11.5" fill="#475569">Core foundations in web apps, databases &amp; programming.</text>
+  </g>
+
+  <!-- RIGHT CARD: CREDENTIALS & CRAFT -->
+  <g>
+    <rect x="546.5" y="0.5" width="453" height="394" rx="18" fill="url(#eBgLight)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="574" y="38" class="sans" font-size="12" font-weight="700" fill="#D97706" letter-spacing="1.4">CREDENTIALS &amp; CRAFT</text>
+
+    <!-- Card 1 -->
+    <rect x="574" y="60" width="398" height="96" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="574" y="60" width="4.5" height="96" rx="2.2" fill="#D97706"/>
+    <text x="592" y="85" class="mono" font-size="10" font-weight="700" fill="#B45309" letter-spacing="0.7">BNSP NATIONAL COMPETENCY · 2025–2028</text>
+    <text x="592" y="109" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Junior Assistant Programmer</text>
+    <text x="592" y="131" class="sans" font-size="11.5" fill="#475569">LSP SMKN 3 Kendal · 8 Units (Data Struct, Debug, Clean Code)</text>
+
+    <!-- Card 2 -->
+    <rect x="574" y="170" width="398" height="96" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="574" y="170" width="4.5" height="96" rx="2.2" fill="#0284C7"/>
+    <text x="592" y="195" class="mono" font-size="10" font-weight="700" fill="#0284C7" letter-spacing="0.7">AXIOO TECH SPECIALIST · INTEL &amp; TDI</text>
+    <text x="592" y="219" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">ACP Junior Web Development (54 JP)</text>
+    <text x="592" y="241" class="sans" font-size="11.5" fill="#475569">Laravel, CodeIgniter 4, Bootstrap 4 &amp; DB Normalization</text>
+
+    <!-- Card 3 -->
+    <rect x="574" y="280" width="398" height="96" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="574" y="280" width="4.5" height="96" rx="2.2" fill="#059669"/>
+    <text x="592" y="305" class="mono" font-size="10" font-weight="700" fill="#047857" letter-spacing="0.7">DESIGN × ENGINEERING ETHOS</text>
+    <text x="592" y="329" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Thoughtful UI/UX · Solid Backend</text>
+    <text x="592" y="351" class="sans" font-size="11.5" fill="#475569">Turning real workflows into fast, maintainable web apps</text>
+  </g>
+</svg>
