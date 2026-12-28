@@ -16,10 +16,7 @@
 <table width="100%">
   <tr>
     <td width="48%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/ascii-dark.svg" />
-        <img src="./assets/ascii-light.svg" width="100%" alt="Aditya Rizqi Faizzaky — Animated ASCII Terminal Portrait" />
-      </picture>
+      <img src="./assets/portrait-terminal.gif" width="100%" alt="Aditya Rizqi Faizzaky — Animated Terminal Portrait" />
     </td>
     <td width="52%" valign="top">
       <strong>About Me</strong><br /><br />
