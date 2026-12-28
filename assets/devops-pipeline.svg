@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="225" viewBox="0 0 1200 225" role="img" aria-label="End-to-End DevOps and Delivery Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="packetGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="223" rx="16" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="sans" font-size="13" font-weight="700" fill="#E2E8F0" letter-spacing="1.4">END-TO-END DEVOPS &amp; DELIVERY PIPELINE</text>
+  <rect x="1024" y="19" width="144" height="26" rx="13" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+  <circle cx="1040" cy="32" r="3.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1052" y="36" class="mono" font-size="10.5" font-weight="600" fill="#6EE7B7">AUTOMATED FLOW</text>
+
+  <!-- Gap Connectors between Cards (mid-card y=114) -->
+  <line x1="220" y1="114" x2="269" y2="114" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="262,110 269,114 262,118" fill="#38BDF8"/>
+
+  <line x1="457" y1="114" x2="506" y2="114" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="499,110 506,114 499,118" fill="#7DD3FC"/>
+
+  <line x1="694" y1="114" x2="743" y2="114" stroke="#818CF8" stroke-width="2" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="736,110 743,114 736,118" fill="#818CF8"/>
+
+  <line x1="931" y1="114" x2="980" y2="114" stroke="#34D399" stroke-width="2" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="973,110 980,114 973,118" fill="#34D399"/>
+
+  <!-- Vertical Telemetry Tap Lines from Cards to Live Bus -->
+  <line x1="126" y1="168" x2="126" y2="196" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="363" y1="168" x2="363" y2="196" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="600" y1="168" x2="600" y2="196" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="837" y1="168" x2="837" y2="196" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="1074" y1="168" x2="1074" y2="196" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Live Telemetry Fiber Bus (below cards, zero text occlusion) -->
+  <path d="M 126 196 L 1074 196" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 126 196 L 1074 196" fill="none" stroke="url(#pipeGrad)" stroke-width="2" stroke-dasharray="10 10" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Bus Junction Nodes -->
+  <circle cx="126" cy="196" r="4" fill="#38BDF8"/>
+  <circle cx="363" cy="196" r="4" fill="#7DD3FC"/>
+  <circle cx="600" cy="196" r="4" fill="#818CF8"/>
+  <circle cx="837" cy="196" r="4" fill="#A5B4FC"/>
+  <circle cx="1074" cy="196" r="4" fill="#34D399"/>
+
+  <!-- Moving Glowing Data Packets along Live Bus -->
+  <circle r="5" fill="#38BDF8" filter="url(#packetGlow)">
+    <animateMotion path="M 126 196 L 1074 196" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.5" fill="#34D399" filter="url(#packetGlow)">
+    <animateMotion path="M 126 196 L 1074 196" dur="4s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 1 -->
+  <g>
+    <rect x="32" y="60" width="188" height="108" rx="12" fill="#0B1120" stroke="#38BDF8" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="48" y="74" width="70" height="20" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="83" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01 · CODE</text>
+    <text x="48" y="118" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Commit &amp; PR</text>
+    <text x="48" y="140" class="mono" font-size="11.5" fill="#94A3B8">Git · TS · C# · PHP</text>
+    <circle cx="200" cy="84" r="3.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Stage 2 -->
+  <g>
+    <rect x="269" y="60" width="188" height="108" rx="12" fill="#0B1120" stroke="#38BDF8" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="285" y="74" width="76" height="20" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="323" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#7DD3FC">02 · VERIFY</text>
+    <text x="285" y="118" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">CI &amp; Tests</text>
+    <text x="285" y="140" class="mono" font-size="11.5" fill="#94A3B8">Actions · E2E · Lint</text>
+    <circle cx="437" cy="84" r="3.5" fill="#7DD3FC"/>
+  </g>
+
+  <!-- Stage 3 -->
+  <g>
+    <rect x="506" y="60" width="188" height="108" rx="12" fill="#0B1120" stroke="#818CF8" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="522" y="74" width="72" height="20" rx="5" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+    <text x="558" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#A5B4FC">03 · BUILD</text>
+    <text x="522" y="118" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Containerize</text>
+    <text x="522" y="140" class="mono" font-size="11.5" fill="#94A3B8">Docker · Nginx</text>
+    <circle cx="674" cy="84" r="3.5" fill="#818CF8"/>
+  </g>
+
+  <!-- Stage 4 -->
+  <g>
+    <rect x="743" y="60" width="188" height="108" rx="12" fill="#0B1120" stroke="#818CF8" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="759" y="74" width="74" height="20" rx="5" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+    <text x="796" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#C4B5FD">04 · STAGE</text>
+    <text x="759" y="118" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Staging Ops</text>
+    <text x="759" y="140" class="mono" font-size="11.5" fill="#94A3B8">Orchestrator · SSO</text>
+    <circle cx="911" cy="84" r="3.5" fill="#C4B5FD"/>
+  </g>
+
+  <!-- Stage 5 -->
+  <g>
+    <rect x="980" y="60" width="188" height="108" rx="12" fill="#0B1120" stroke="#34D399" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="74" width="66" height="20" rx="5" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="1029" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">05 · LIVE</text>
+    <text x="996" y="118" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Prod Ship</text>
+    <text x="996" y="140" class="mono" font-size="11.5" fill="#94A3B8">ERP · Web Systems</text>
+    <circle cx="1148" cy="84" r="3.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
