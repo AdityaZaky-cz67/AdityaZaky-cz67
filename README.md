@@ -50,8 +50,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,vue,html,css,scss,bootstrap,vite,php,laravel,cs,dotnet,nodejs,express,py,mysql,docker,git&perline=9&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,js,vue,html,css,scss,bootstrap,vite,php,laravel,cs,dotnet,nodejs,express,py,mysql,docker,git&perline=9&theme=light" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cvue%2Chtml%2Ccss%2Cscss%2Cbootstrap%2Cvite%2Cphp%2Claravel%2Ccs%2Cdotnet%2Cnodejs%2Cexpress%2Cpy%2Cmysql%2Cdocker%2Cgit&perline=9&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cvue%2Chtml%2Ccss%2Cscss%2Cbootstrap%2Cvite%2Cphp%2Claravel%2Ccs%2Cdotnet%2Cnodejs%2Cexpress%2Cpy%2Cmysql%2Cdocker%2Cgit&perline=9&theme=light" alt="Tech Stack Icons" />
   </picture>
 </p>
 
