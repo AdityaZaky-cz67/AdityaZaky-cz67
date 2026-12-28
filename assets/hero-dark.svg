@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-label="Aditya Rizqi Faizzaky — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0D111A"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+
+    <linearGradient id="rimHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+
+    <linearGradient id="nameAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="chartLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="chartArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="btnBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+
+    <linearGradient id="btnShipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <pattern id="dotMatrix" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1000" height="410" rx="18"/>
+    </clipPath>
+
+    <clipPath id="roleClip">
+      <rect x="44" y="194" width="445" height="30"/>
+    </clipPath>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+      .orb-a { animation: driftA 16s ease-in-out infinite; }
+      .orb-b { animation: driftB 20s ease-in-out infinite; }
+      .role-track { animation: roleSlide 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .float-pill { animation: floatSlow 5.5s ease-in-out infinite; }
+      .chart-stroke { stroke-dasharray: 420; stroke-dashoffset: 0; animation: drawChart 8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cursor-move { animation: cursorChoreo 8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .card-a { animation: cardAState 8s ease-in-out infinite; }
+      .card-b { animation: cardBState 8s ease-in-out infinite; }
+      .btn-press { animation: btnScale 8s cubic-bezier(0.22, 1, 0.36, 1) infinite; transform-box: fill-box; transform-origin: center; }
+      .btn-shipped { animation: btnShipFade 8s ease-in-out infinite; }
+      .btn-ripple { animation: rippleWave 8s cubic-bezier(0.22, 1, 0.36, 1) infinite; transform-box: fill-box; transform-origin: center; }
+      .pill-0 { animation: chipGlow 6s ease-in-out 0s infinite; }
+      .pill-1 { animation: chipGlow 6s ease-in-out 0.6s infinite; }
+      .pill-2 { animation: chipGlow 6s ease-in-out 1.2s infinite; }
+      .pill-3 { animation: chipGlow 6s ease-in-out 1.8s infinite; }
+      .pill-4 { animation: chipGlow 6s ease-in-out 2.4s infinite; }
+      .pill-5 { animation: chipGlow 6s ease-in-out 3.0s infinite; }
+      .pill-6 { animation: chipGlow 6s ease-in-out 3.6s infinite; }
+      .pill-7 { animation: chipGlow 6s ease-in-out 4.2s infinite; }
+      .pill-8 { animation: chipGlow 6s ease-in-out 4.8s infinite; }
+
+      @keyframes driftA {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(28px, -18px); }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, 20px); }
+      }
+      @keyframes roleSlide {
+        0%, 26% { transform: translateY(0px); }
+        33%, 59% { transform: translateY(-32px); }
+        66%, 92% { transform: translateY(-64px); }
+        100% { transform: translateY(-96px); }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes drawChart {
+        0% { stroke-dashoffset: 420; opacity: 0.35; }
+        22%, 88% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.35; }
+      }
+      @keyframes cardAState {
+        0%, 100% { stroke: #22293C; }
+        10%, 30% { stroke: #818CF8; }
+        36% { stroke: #22293C; }
+      }
+      @keyframes cardBState {
+        0%, 30%, 100% { stroke: #22293C; }
+        38%, 55% { stroke: #38BDF8; }
+        60% { stroke: #22293C; }
+      }
+      @keyframes cursorChoreo {
+        0% { transform: translate(678px, 128px); opacity: 0; }
+        8%, 26% { transform: translate(678px, 128px); opacity: 1; }
+        36%, 52% { transform: translate(854px, 128px); opacity: 1; }
+        61%, 70% { transform: translate(884px, 316px); opacity: 1; }
+        80%, 91% { transform: translate(852px, 224px); opacity: 1; }
+        97%, 100% { transform: translate(678px, 128px); opacity: 0; }
+      }
+      @keyframes btnScale {
+        0%, 62%, 70%, 100% { transform: scale(1); }
+        65% { transform: scale(0.93); }
+      }
+      @keyframes btnShipFade {
+        0%, 63%, 92%, 100% { opacity: 0; }
+        67%, 86% { opacity: 1; }
+      }
+      @keyframes rippleWave {
+        0%, 63% { transform: scale(0.4); opacity: 0; }
+        65% { transform: scale(0.8); opacity: 0.55; }
+        76%, 100% { transform: scale(2.2); opacity: 0; }
+      }
+      @keyframes chipGlow {
+        0%, 24%, 100% { stroke: #232B3E; }
+        12% { stroke: #38BDF8; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas & Matrix -->
+    <rect x="0" y="0" width="1000" height="410" fill="url(#bgDark)"/>
+    <rect x="0" y="0" width="1000" height="410" fill="url(#dotMatrix)"/>
+
+    <!-- Ambient Mesh Auroras -->
+    <circle cx="170" cy="70" r="280" fill="url(#orbViolet)" class="orb-a"/>
+    <circle cx="840" cy="310" r="260" fill="url(#orbSky)" class="orb-b"/>
+
+    <!-- Top Edge Rim -->
+    <line x1="60" y1="1" x2="940" y2="1" stroke="url(#rimHighlight)" stroke-width="1.5"/>
+
+    <!-- LEFT COLUMN: IDENTITY & STACK -->
+    <g>
+      <!-- Status Pill -->
+      <rect x="44" y="38" width="302" height="30" rx="15" fill="#131926" stroke="#232B3E" stroke-width="1"/>
+      <circle cx="62" cy="53" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="62" cy="53" r="4" fill="none" stroke="#34D399" stroke-width="1.2">
+        <animate attributeName="r" values="4;10" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="76" y="57" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">Full-Stack Developer  ·  Jakarta, Indonesia</text>
+
+      <!-- Sculptural Name -->
+      <text x="44" y="124" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="url(#nameWhite)">Aditya Rizqi</text>
+      <text x="44" y="172" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="url(#nameAccent)">Faizzaky</text>
+
+      <!-- GSAP-Style Kinetic Role Carousel -->
+      <g clip-path="url(#roleClip)">
+        <g class="role-track">
+          <text x="44" y="214" class="sans" font-size="16" font-weight="600" fill="#E2E8F0">Building clean interfaces &amp; smooth UX</text>
+          <text x="44" y="246" class="sans" font-size="16" font-weight="600" fill="#38BDF8">Engineering scalable full-stack web apps</text>
+          <text x="44" y="278" class="sans" font-size="16" font-weight="600" fill="#A5B4FC">From thoughtful UI pixels to solid APIs</text>
+          <text x="44" y="310" class="sans" font-size="16" font-weight="600" fill="#E2E8F0">Building clean interfaces &amp; smooth UX</text>
+        </g>
+      </g>
+
+      <!-- Short Philosophy -->
+      <text x="44" y="252" class="sans" font-size="13.5" fill="#94A3B8">Crafting fast, intuitive web applications where</text>
+      <text x="44" y="272" class="sans" font-size="13.5" fill="#94A3B8">refined UI/UX meets dependable backend code.</text>
+
+      <!-- Staggered Tech Stack Pills -->
+      <!-- Row 1 -->
+      <rect x="44" y="302" width="90" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-0"/>
+      <text x="89" y="320" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">TypeScript</text>
+
+      <rect x="142" y="302" width="66" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-1"/>
+      <text x="175" y="320" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Vue.js</text>
+
+      <rect x="216" y="302" width="90" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-2"/>
+      <text x="261" y="320" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">JavaScript</text>
+
+      <rect x="314" y="302" width="90" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-3"/>
+      <text x="359" y="320" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">CSS / SCSS</text>
+
+      <!-- Row 2 -->
+      <rect x="44" y="338" width="70" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-4"/>
+      <text x="79" y="356" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Laravel</text>
+
+      <rect x="122" y="338" width="48" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-5"/>
+      <text x="146" y="356" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">PHP</text>
+
+      <rect x="178" y="338" width="84" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-6"/>
+      <text x="220" y="356" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">C# / .NET</text>
+
+      <rect x="270" y="338" width="70" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-7"/>
+      <text x="305" y="356" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Node.js</text>
+
+      <rect x="348" y="338" width="60" height="28" rx="8" fill="#131926" stroke="#232B3E" class="pill-8"/>
+      <text x="378" y="356" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">MySQL</text>
+    </g>
+
+    <!-- RIGHT COLUMN: INTERACTIVE ANIMATED WEB APP UI SHOWCASE -->
+    <g>
+      <!-- App Window Frame -->
+      <rect x="528" y="36" width="428" height="328" rx="16" fill="#0F1420" stroke="#232B3E" stroke-width="1.2" filter="url(#cardShadow)"/>
+
+      <!-- Window Top Chrome -->
+      <line x1="528" y1="70" x2="956" y2="70" stroke="#1E2536" stroke-width="1"/>
+      <circle cx="548" cy="53" r="4.5" fill="#EF4444"/>
+      <circle cx="564" cy="53" r="4.5" fill="#F59E0B"/>
+      <circle cx="580" cy="53" r="4.5" fill="#10B981"/>
+
+      <!-- Frosted URL Bar -->
+      <rect x="646" y="42" width="188" height="22" rx="6" fill="#161D2E" stroke="#232B3E" stroke-width="1"/>
+      <text x="740" y="57" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">app.aditya.dev</text>
+
+      <!-- Live Indicator -->
+      <rect x="880" y="42" width="60" height="22" rx="11" fill="#13221F" stroke="#10B981" stroke-opacity="0.35"/>
+      <circle cx="894" cy="53" r="3" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="904" y="56.5" class="mono" font-size="10" font-weight="600" fill="#6EE7B7">Live</text>
+
+      <!-- Slim Icon Sidebar -->
+      <line x1="574" y1="70" x2="574" y2="364" stroke="#1E2536" stroke-width="1"/>
+      <rect x="538" y="84" width="26" height="26" rx="7" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <rect x="545" y="91" width="5" height="5" rx="1" fill="#38BDF8"/>
+      <rect x="552" y="91" width="5" height="5" rx="1" fill="#38BDF8" fill-opacity="0.6"/>
+      <rect x="545" y="98" width="5" height="5" rx="1" fill="#38BDF8" fill-opacity="0.6"/>
+      <rect x="552" y="98" width="5" height="5" rx="1" fill="#38BDF8"/>
+
+      <circle cx="551" cy="134" r="6" fill="none" stroke="#64748B" stroke-width="1.4"/>
+      <path d="M 544 172 L 548 168 L 544 164 M 558 172 L 554 168 L 558 164" fill="none" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 544 208 L 548 202 L 552 206 L 558 198" fill="none" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Metric Card A -->
+      <rect x="588" y="84" width="171" height="70" rx="10" fill="#141B2B" stroke="#22293C" stroke-width="1.2" class="card-a"/>
+      <text x="602" y="103" class="mono" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="0.8">INTERFACE</text>
+      <text x="602" y="124" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Clean UI/UX</text>
+      <circle cx="606" cy="140" r="3" fill="#A5B4FC"/>
+      <text x="615" y="143.5" class="mono" font-size="10.5" fill="#A5B4FC">Responsive</text>
+
+      <!-- Metric Card B -->
+      <rect x="771" y="84" width="171" height="70" rx="10" fill="#141B2B" stroke="#22293C" stroke-width="1.2" class="card-b"/>
+      <text x="785" y="103" class="mono" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="0.8">ARCHITECTURE</text>
+      <text x="785" y="124" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">API · SQL</text>
+      <circle cx="789" cy="140" r="3" fill="#38BDF8"/>
+      <text x="798" y="143.5" class="mono" font-size="10.5" fill="#38BDF8">Full-Stack</text>
+
+      <!-- Self-Drawing Spline Chart Panel -->
+      <rect x="588" y="166" width="354" height="110" rx="10" fill="#141B2B" stroke="#22293C" stroke-width="1.2"/>
+      <text x="604" y="187" class="sans" font-size="12" font-weight="600" fill="#CBD5E1">Experience Score</text>
+
+      <!-- Badge inside chart -->
+      <rect x="862" y="174" width="66" height="20" rx="10" fill="#13221F" stroke="#10B981" stroke-opacity="0.35"/>
+      <text x="895" y="187.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">98 / 100</text>
+
+      <!-- Frosted mini tag -->
+      <rect x="668" y="198" width="88" height="18" rx="6" fill="#1E293B" stroke="#334155" stroke-width="0.8"/>
+      <text x="712" y="210" text-anchor="middle" class="mono" font-size="9.5" fill="#7DD3FC">Fast · Smooth</text>
+
+      <!-- Grid Lines -->
+      <line x1="604" y1="220" x2="926" y2="220" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 4"/>
+      <line x1="604" y1="242" x2="926" y2="242" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 4"/>
+      <line x1="604" y1="262" x2="926" y2="262" stroke="#1E293B" stroke-width="0.8"/>
+
+      <!-- Area & Self-Drawing Curve -->
+      <path d="M 604 256 C 648 252, 672 232, 712 234 C 752 236, 774 214, 818 216 C 862 218, 888 202, 926 204 L 926 262 L 604 262 Z" fill="url(#chartArea)"/>
+      <path d="M 604 256 C 648 252, 672 232, 712 234 C 752 236, 774 214, 818 216 C 862 218, 888 202, 926 204" fill="none" stroke="url(#chartLine)" stroke-width="2.4" stroke-linecap="round" class="chart-stroke" filter="url(#softGlow)"/>
+      <circle cx="926" cy="204" r="4" fill="#34D399" filter="url(#softGlow)"/>
+
+      <!-- Action Row -->
+      <rect x="588" y="288" width="354" height="50" rx="10" fill="#141B2B" stroke="#22293C" stroke-width="1.2"/>
+      <text x="604" y="317" class="mono" font-size="11.5" fill="#94A3B8">Vue · Laravel · .NET</text>
+
+      <!-- Interactive Preview UI -> Shipped Button -->
+      <g transform="translate(822, 297)">
+        <g class="btn-press">
+          <rect x="0" y="0" width="108" height="32" rx="8" fill="url(#btnBaseGrad)"/>
+          <text x="54" y="20" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">Preview UI</text>
+
+          <g class="btn-shipped">
+            <rect x="0" y="0" width="108" height="32" rx="8" fill="url(#btnShipGrad)"/>
+            <text x="54" y="20" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">✓ Shipped</text>
+          </g>
+        </g>
+        <circle cx="54" cy="16" r="16" fill="none" stroke="#34D399" stroke-width="1.6" class="btn-ripple"/>
+      </g>
+
+      <!-- Floating Layered Glass Pill (cleanly sits in bottom bezel below action row) -->
+      <g class="float-pill">
+        <rect x="500" y="346" width="176" height="32" rx="10" fill="#161E31" stroke="#334155" stroke-width="1.1" filter="url(#cardShadow)"/>
+        <circle cx="517" cy="362" r="3.8" fill="#34D399"/>
+        <text x="529" y="366" class="mono" font-size="11" fill="#E2E8F0">&lt;UI status="crafted" /&gt;</text>
+      </g>
+
+      <!-- Choreographed Vector Cursor -->
+      <g class="cursor-move">
+        <path d="M 0 0 L 0 16 L 4.3 12.6 L 7.4 18.6 L 9.8 17.5 L 6.7 11.5 L 12 11 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.3" stroke-linejoin="round" filter="url(#softGlow)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Frame -->
+  <rect x="0.5" y="0.5" width="999" height="409" rx="18" fill="none" stroke="#22283A" stroke-width="1"/>
+</svg>

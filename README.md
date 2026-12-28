@@ -1,43 +1,55 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Aditya Rizqi Faizzaky — DevOps &amp; Full-Stack Developer" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Aditya Rizqi Faizzaky — Full-Stack Developer" />
 </picture>
 
-I work across DevOps and full-stack web engineering in Jakarta. Most of my time goes into automating deployment pipelines, containerizing services, and building reliable internal business applications.
+<br />
 
-### Currently
-
-Focusing on multi-repo CI/CD workflows, Docker-based staging and production releases, SSO/BFF authentication bridges, and cross-module enterprise web integrations.
+Full-Stack Developer based in Jakarta, crafting clean web interfaces and dependable backend applications from end to end. Focused on intuitive UI/UX, responsive front-end engineering, and structured business systems.
 
 ### Selected Work
 
-**[Laundrify](https://github.com/AdityaZaky-cz67/laundry_system)**<br />
-Full-stack laundry admin dashboard with order lifecycle locks, payment controls, and automated self-hosted Docker deployment.<br />
-<sub>Node.js · Express · MySQL · Nginx · Docker · GitHub Actions</sub>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/AdityaZaky-cz67/laundry_system">Laundrify</a></strong>
+      <br />
+      <sub>Full-stack laundry operations dashboard with order lifecycle locks, payment controls, and containerized deployment.</sub>
+      <br /><br />
+      <code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>Nginx</code> <code>Docker</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/AdityaZaky-cz67/cafe_laravel">Cafe Management</a></strong>
+      <br />
+      <sub>Modern web application built with Laravel 12, Blade templates, Vite asset bundling, and Docker Compose.</sub>
+      <br /><br />
+      <code>Laravel 12</code> <code>PHP 8.2</code> <code>Vite</code> <code>Blade</code> <code>Docker</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/AdityaZaky-cz67/belajar-cicd">Web Delivery Sandbox</a></strong> · <a href="https://belajar-cicd-liard.vercel.app">Live ↗</a>
+      <br />
+      <sub>Automated build and continuous deployment workflow from GitHub Actions to Vercel.</sub>
+      <br /><br />
+      <code>GitHub Actions</code> <code>Vercel</code> <code>HTML</code>
+    </td>
+  </tr>
+</table>
 
-**[Cafe Management](https://github.com/AdityaZaky-cz67/cafe_laravel)**<br />
-Containerized web application with Blade templates, Vite asset bundling, Docker Compose, and CI/CD automation.<br />
-<sub>Laravel 12 · PHP 8.2 · Vite · Docker · GitHub Actions</sub>
+### Tech Stack
 
-**[CI/CD Pipeline Lab](https://github.com/AdityaZaky-cz67/belajar-cicd)** · [live](https://belajar-cicd-liard.vercel.app)<br />
-Continuous integration and automated deployment workflow connecting GitHub Actions to Vercel.<br />
-<sub>GitHub Actions · Vercel · CI/CD</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,vue,html,css,scss,bootstrap,vite,laravel,php,cs,dotnet,nodejs,express,mysql,git&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,js,vue,html,css,scss,bootstrap,vite,laravel,php,cs,dotnet,nodejs,express,mysql,git&perline=8&theme=light" alt="Full-Stack Tech Stack" />
+  </picture>
+</p>
 
-### Stack
+<br />
 
-- **DevOps & Infra:** Docker, GitHub Actions, Linux, Nginx, Bash, Git, Vercel
-- **Backend:** C# (.NET), PHP (Laravel / CodeIgniter 4), Node.js (Express), Python
-- **Frontend:** TypeScript, JavaScript, Vue.js, Blade, Bootstrap, Vite
-- **Data & Auth:** MySQL, SQL, JWT / SSO, Reverse Proxy
-
-### Background
-
-- **SMK Negeri 5 Surakarta** — Software Engineering (RPL), Class of 2026
-- **Certified:** BNSP Junior Assistant Programmer · Axioo / Intel ACP Junior Web Development
-
-### Contact
-
-[afaizzaky@gmail.com](mailto:afaizzaky@gmail.com) · [GitHub](https://github.com/AdityaZaky-cz67)
+<p align="center">
+  <sub>SMK Negeri 5 Surakarta (Software Engineering '26) · BNSP Certified Junior Programmer · Axioo / Intel ACP Web Development</sub><br />
+  <a href="mailto:afaizzaky@gmail.com">afaizzaky@gmail.com</a> · <a href="https://github.com/AdityaZaky-cz67">GitHub</a>
+</p>
 
 <br />
 
