@@ -6,12 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:afaizzaky@gmail.com">
-    <img src="https://img.shields.io/badge/Email-afaizzaky%40gmail.com-131926?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Jakarta-Indonesia-131926?style=flat-square&logo=openstreetmap&logoColor=34D399" alt="Location" />
-  <img src="https://img.shields.io/badge/BNSP-Certified_Programmer-131926?style=flat-square&logo=checkmarx&logoColor=F59E0B" alt="BNSP Certified" />
-  <img src="https://komarev.com/ghpvc/?username=AdityaZaky-cz67&style=flat-square&color=6366F1&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="mailto:afaizzaky@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><img src="./assets/btn-email-light.svg" height="36" alt="Email afaizzaky@gmail.com" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/AdityaZaky-cz67?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-projects-dark.svg" /><img src="./assets/btn-projects-light.svg" height="36" alt="Explore Projects" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/AdityaZaky-cz67"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" /><img src="./assets/btn-github-light.svg" height="36" alt="@AdityaZaky-cz67" /></picture></a>
 </p>
 
 <br />

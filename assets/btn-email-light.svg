@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="36" viewBox="0 0 212 36" role="img" aria-label="Email afaizzaky@gmail.com">
+  <rect x="0.5" y="0.5" width="211" height="35" rx="17.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="16" y="12" width="14" height="11" rx="2" fill="none" stroke="#0284C7" stroke-width="1.4"/>
+  <path d="M 16.8 13 L 23 18 L 29.2 13" fill="none" stroke="#0284C7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">afaizzaky@gmail.com</text>
+</svg>
