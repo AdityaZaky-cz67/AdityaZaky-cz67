@@ -15,7 +15,13 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/ascii-dark.svg" />
+        <img src="./assets/ascii-light.svg" width="100%" alt="Aditya Rizqi Faizzaky — Animated ASCII Terminal Portrait" />
+      </picture>
+    </td>
+    <td width="52%" valign="top">
       <strong>About Me</strong><br /><br />
       Full-Stack Developer crafting responsive web interfaces, intuitive user journeys, and structured backend systems from wireframe to production.
       <br /><br />
@@ -24,8 +30,7 @@
         <tr><td><strong>Focus</strong></td><td>Full-Stack Web &amp; UI/UX</td></tr>
         <tr><td><strong>Education</strong></td><td>SMKN 5 Surakarta (RPL '26)</td></tr>
       </table>
-    </td>
-    <td width="50%" valign="top">
+      <br />
       <strong>Currently Building</strong><br /><br />
       <table>
         <tr><td>🎨</td><td>Interactive dashboards &amp; responsive UIs with <b>Vue.js</b> &amp; <b>TypeScript</b></td></tr>
