@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365" role="img" aria-label="Programming Languages and Full-Stack Architecture">
   <defs>
     <linearGradient id="lBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#101625"/>
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
     <linearGradient id="lSubDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141B2D"/>
-      <stop offset="100%" stop-color="#101624"/>
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#161B22"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
@@ -37,91 +37,91 @@
 
   <!-- LEFT CARD: PROGRAMMING LANGUAGES -->
   <g>
-    <rect x="0.5" y="0.5" width="506" height="364" rx="18" fill="url(#lBgDark)" stroke="#22283A" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="506" height="364" rx="18" fill="url(#lBgDark)" stroke="#30363D" stroke-width="1"/>
     <text x="28" y="38" class="sans" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.4">PROGRAMMING LANGUAGES</text>
-    <rect x="380" y="22" width="100" height="24" rx="12" fill="#131926" stroke="#232B3E"/>
-    <text x="430" y="37.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#94A3B8">6 LANGUAGES</text>
+    <rect x="380" y="22" width="100" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="430" y="37.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#8B949E">6 LANGUAGES</text>
 
     <!-- Row 1: TS / JS -->
-    <text x="28" y="76" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">TypeScript &amp; JavaScript</text>
-    <text x="480" y="76" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Vue · Node.js · Express</text>
-    <rect x="28" y="86" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="76" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">TypeScript &amp; JavaScript</text>
+    <text x="480" y="76" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Vue · Node.js · Express</text>
+    <rect x="28" y="86" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="86" width="416" height="7" rx="3.5" fill="#38BDF8" class="bar-0"/>
 
     <!-- Row 2: PHP -->
-    <text x="28" y="124" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">PHP</text>
-    <text x="480" y="124" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Laravel 12 · CodeIgniter 4 · Blade</text>
-    <rect x="28" y="134" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="124" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">PHP</text>
+    <text x="480" y="124" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Laravel 12 · CodeIgniter 4 · Blade</text>
+    <rect x="28" y="134" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="134" width="398" height="7" rx="3.5" fill="#818CF8" class="bar-1"/>
 
     <!-- Row 3: HTML / CSS / SCSS -->
-    <text x="28" y="172" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">HTML5 · CSS3 · SCSS</text>
-    <text x="480" y="172" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Responsive UI · Bootstrap</text>
-    <rect x="28" y="182" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="172" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">HTML5 · CSS3 · SCSS</text>
+    <text x="480" y="172" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Responsive UI · Bootstrap</text>
+    <rect x="28" y="182" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="182" width="407" height="7" rx="3.5" fill="#34D399" class="bar-2"/>
 
     <!-- Row 4: C# (.NET) -->
-    <text x="28" y="220" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">C# (.NET)</text>
-    <text x="480" y="220" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Web APIs · Business Systems</text>
-    <rect x="28" y="230" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="220" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">C# (.NET)</text>
+    <text x="480" y="220" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Web APIs · Business Systems</text>
+    <rect x="28" y="230" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="230" width="370" height="7" rx="3.5" fill="#A78BFA" class="bar-3"/>
 
     <!-- Row 5: SQL -->
-    <text x="28" y="268" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">SQL (MySQL)</text>
-    <text x="480" y="268" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Schema Design · Queries</text>
-    <rect x="28" y="278" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="268" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">SQL (MySQL)</text>
+    <text x="480" y="268" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Schema Design · Queries</text>
+    <rect x="28" y="278" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="278" width="384" height="7" rx="3.5" fill="#F59E0B" class="bar-4"/>
 
     <!-- Row 6: Python -->
-    <text x="28" y="316" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Python</text>
-    <text x="480" y="316" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Automation · Utility Scripts</text>
-    <rect x="28" y="326" width="452" height="7" rx="3.5" fill="#1E293B"/>
+    <text x="28" y="316" class="sans" font-size="13.5" font-weight="600" fill="#E6EDF3">Python</text>
+    <text x="480" y="316" text-anchor="end" class="mono" font-size="11" fill="#8B949E">Automation · Utility Scripts</text>
+    <rect x="28" y="326" width="452" height="7" rx="3.5" fill="#21262D"/>
     <rect x="28" y="326" width="334" height="7" rx="3.5" fill="#38BDF8" class="bar-5"/>
   </g>
 
   <!-- RIGHT CARD: FULL-STACK ARCHITECTURE 2x2 -->
   <g>
-    <rect x="522.5" y="0.5" width="477" height="364" rx="18" fill="url(#lBgDark)" stroke="#22283A" stroke-width="1"/>
+    <rect x="522.5" y="0.5" width="477" height="364" rx="18" fill="url(#lBgDark)" stroke="#30363D" stroke-width="1"/>
     <text x="550" y="38" class="sans" font-size="12" font-weight="700" fill="#A5B4FC" letter-spacing="1.4">FULL-STACK ARCHITECTURE</text>
 
     <!-- Subcard 1: Frontend & UI -->
-    <rect x="550" y="60" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#22293C"/>
+    <rect x="550" y="60" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#30363D"/>
     <circle cx="568" cy="82" r="4" fill="#38BDF8" class="dot-0"/>
-    <text x="580" y="86" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">Frontend &amp; UI</text>
-    <text x="566" y="111" class="sans" font-size="12" fill="#94A3B8">Vue.js · TypeScript</text>
-    <text x="566" y="130" class="sans" font-size="12" fill="#94A3B8">JavaScript · HTML5</text>
-    <text x="566" y="149" class="sans" font-size="12" fill="#94A3B8">CSS3 · SCSS · Bootstrap</text>
-    <rect x="566" y="164" width="124" height="20" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.3"/>
+    <text x="580" y="86" class="sans" font-size="14" font-weight="700" fill="#E6EDF3">Frontend &amp; UI</text>
+    <text x="566" y="111" class="sans" font-size="12" fill="#8B949E">Vue.js · TypeScript</text>
+    <text x="566" y="130" class="sans" font-size="12" fill="#8B949E">JavaScript · HTML5</text>
+    <text x="566" y="149" class="sans" font-size="12" fill="#8B949E">CSS3 · SCSS · Bootstrap</text>
+    <rect x="566" y="164" width="124" height="20" rx="6" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.3"/>
     <text x="628" y="177.5" text-anchor="middle" class="mono" font-size="9.5" fill="#7DD3FC">Responsive UX · Vite</text>
 
     <!-- Subcard 2: Backend & APIs -->
-    <rect x="768" y="60" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#22293C"/>
+    <rect x="768" y="60" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#30363D"/>
     <circle cx="786" cy="82" r="4" fill="#818CF8" class="dot-1"/>
-    <text x="798" y="86" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">Backend &amp; APIs</text>
-    <text x="784" y="111" class="sans" font-size="12" fill="#94A3B8">Laravel 12 · PHP 8.2</text>
-    <text x="784" y="130" class="sans" font-size="12" fill="#94A3B8">CodeIgniter 4 · Blade</text>
-    <text x="784" y="149" class="sans" font-size="12" fill="#94A3B8">C# (.NET) · Node.js</text>
-    <rect x="784" y="164" width="128" height="20" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.3"/>
+    <text x="798" y="86" class="sans" font-size="14" font-weight="700" fill="#E6EDF3">Backend &amp; APIs</text>
+    <text x="784" y="111" class="sans" font-size="12" fill="#8B949E">Laravel 12 · PHP 8.2</text>
+    <text x="784" y="130" class="sans" font-size="12" fill="#8B949E">CodeIgniter 4 · Blade</text>
+    <text x="784" y="149" class="sans" font-size="12" fill="#8B949E">C# (.NET) · Node.js</text>
+    <rect x="784" y="164" width="128" height="20" rx="6" fill="#0D1117" stroke="#818CF8" stroke-opacity="0.3"/>
     <text x="848" y="177.5" text-anchor="middle" class="mono" font-size="9.5" fill="#A5B4FC">Express · REST APIs</text>
 
     <!-- Subcard 3: Database & Auth -->
-    <rect x="550" y="210" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#22293C"/>
+    <rect x="550" y="210" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#30363D"/>
     <circle cx="568" cy="232" r="4" fill="#34D399" class="dot-2"/>
-    <text x="580" y="236" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">Database &amp; Auth</text>
-    <text x="566" y="261" class="sans" font-size="12" fill="#94A3B8">MySQL · Relational SQL</text>
-    <text x="566" y="280" class="sans" font-size="12" fill="#94A3B8">Schema Normalization</text>
-    <text x="566" y="299" class="sans" font-size="12" fill="#94A3B8">JWT · SSO · BFF Auth</text>
-    <rect x="566" y="314" width="108" height="20" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.3"/>
+    <text x="580" y="236" class="sans" font-size="14" font-weight="700" fill="#E6EDF3">Database &amp; Auth</text>
+    <text x="566" y="261" class="sans" font-size="12" fill="#8B949E">MySQL · Relational SQL</text>
+    <text x="566" y="280" class="sans" font-size="12" fill="#8B949E">Schema Normalization</text>
+    <text x="566" y="299" class="sans" font-size="12" fill="#8B949E">JWT · SSO · BFF Auth</text>
+    <rect x="566" y="314" width="108" height="20" rx="6" fill="#0D1117" stroke="#34D399" stroke-opacity="0.3"/>
     <text x="620" y="327.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6EE7B7">Data Integrity</text>
 
     <!-- Subcard 4: Build & Delivery -->
-    <rect x="768" y="210" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#22293C"/>
+    <rect x="768" y="210" width="204" height="136" rx="12" fill="url(#lSubDark)" stroke="#30363D"/>
     <circle cx="786" cy="232" r="4" fill="#F59E0B" class="dot-3"/>
-    <text x="798" y="236" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">Build &amp; Delivery</text>
-    <text x="784" y="261" class="sans" font-size="12" fill="#94A3B8">Git · GitHub Actions</text>
-    <text x="784" y="280" class="sans" font-size="12" fill="#94A3B8">Docker · Compose</text>
-    <text x="784" y="299" class="sans" font-size="12" fill="#94A3B8">Nginx · Linux · Vercel</text>
-    <rect x="784" y="314" width="120" height="20" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.3"/>
+    <text x="798" y="236" class="sans" font-size="14" font-weight="700" fill="#E6EDF3">Build &amp; Delivery</text>
+    <text x="784" y="261" class="sans" font-size="12" fill="#8B949E">Git · GitHub Actions</text>
+    <text x="784" y="280" class="sans" font-size="12" fill="#8B949E">Docker · Compose</text>
+    <text x="784" y="299" class="sans" font-size="12" fill="#8B949E">Nginx · Linux · Vercel</text>
+    <rect x="784" y="314" width="120" height="20" rx="6" fill="#0D1117" stroke="#F59E0B" stroke-opacity="0.3"/>
     <text x="844" y="327.5" text-anchor="middle" class="mono" font-size="9.5" fill="#FCD34D">Production Ready</text>
   </g>
 </svg>
