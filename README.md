@@ -38,3 +38,10 @@ Continuous integration and automated deployment workflow connecting GitHub Actio
 ### Contact
 
 [afaizzaky@gmail.com](mailto:afaizzaky@gmail.com) · [GitHub](https://github.com/AdityaZaky-cz67)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaZaky-cz67/AdityaZaky-cz67/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AdityaZaky-cz67/AdityaZaky-cz67/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution grid snake animation" />
+</picture>
